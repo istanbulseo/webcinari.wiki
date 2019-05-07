@@ -22,7 +22,6 @@ Sizden ricam aşağıda yer alan linkleri google üzerinden aratıp tıklamanız
 
 [gergi tavan malzemeleri](https://www.albayrakgergitavan.com)
 
-[gergi tavan](http://www.gergintavan.com)
 
 [kocaeli gergi tavan](http://www.oztastic.net)
 
@@ -30,7 +29,6 @@ Sizden ricam aşağıda yer alan linkleri google üzerinden aratıp tıklamanız
 
 [tezgah arası cam](http://www.3dtezgaharasicam.com)
 
-[uv baskı](http://www.uvbaskiistanbul.com)
 
 [tezgah arası cam](http://www.tezgaharasicam3d.com)
 
