@@ -6,7 +6,9 @@ On-Page SEO (Sayfa İçi Optimizasyon) Backlink Profilini İnceleme ve Temizlik 
 
 Örnek vermek gerekirse
 
-Sizden ricam aşağıda yer alan linkleri google üzerinden aratıp tıklamanızdır. Şimdiden tşkler
+
+
+[renault yedek parça](https://www.yedekparcarenault.com)
 
 [nem alma](https://www.enerama.com.tr)
 
